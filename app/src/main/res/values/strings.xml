@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">CareRoute</string>
+    <string name="nav_triage">OPD Triage</string>
+    <string name="nav_wards_doctors">Wards &amp; MDs</string>
+    <string name="nav_bookings">OPD Tokens</string>
+    <string name="dev_drawer_trigger">CLI / OOP</string>
+    <string name="theme_toggle_desc">Toggle light or dark CareRoute theme</string>
+    <string name="logo_emblem_desc">CareRoute lotus and medical routing emblem</string>
+    <string name="triage_banner_desc">CareRoute patient assignment and doctor booking emblem</string>
+    <string name="auto_route_title">Assigned Department</string>
+    <string name="manual_override_label">Change Department</string>
+</resources>
